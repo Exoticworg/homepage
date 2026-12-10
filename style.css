@@ -144,6 +144,12 @@ footer a{color:var(--muted)}
 .legal p,.legal li{color:#d3c7b5}
 .todo{background:rgba(219,164,74,.12);border:1px dashed #dba44a;color:#f0cd8d;padding:1px 6px;border-radius:5px}
 
+.spielbild{display:block;padding:0;overflow:hidden;transition:.15s}
+.spielbild img{display:block;width:100%;height:auto}
+.spielbild:hover{border-color:var(--gold);transform:translateY(-2px)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.shots img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
+#spiele .btn{margin-top:6px}
 @media (max-width:900px){
   .g4,.g3,.g4.g5{grid-template-columns:repeat(2,1fr)}
   .plan{grid-template-columns:repeat(4,1fr)}
