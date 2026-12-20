@@ -1,15 +1,15 @@
 {
-  "woche_ab": "2026-12-14",
+  "woche_ab": "2026-12-21",
   "pause": false,
   "hinweis": "",
   "tage": {
     "Mo": {
-      "zeit": "",
-      "spiel": ""
+      "zeit": "19:00",
+      "spiel": "7 Days to Die"
     },
     "Di": {
-      "zeit": "",
-      "spiel": ""
+      "zeit": "19:00",
+      "spiel": "Farcry 5 mit Matinka"
     },
     "Mi": {
       "zeit": "",
@@ -17,20 +17,20 @@
     },
     "Do": {
       "zeit": "",
-      "spiel": ""
+      "spiel": "Weihnachtsjedöns mit Fest der Hiebe"
     },
     "Fr": {
       "zeit": "",
-      "spiel": ""
+      "spiel": "Fest der Hiebe Part 2"
     },
     "Sa": {
       "zeit": "",
-      "spiel": ""
+      "spiel": "Fest der.. keine Ahnung."
     },
     "So": {
       "zeit": "",
       "spiel": ""
     }
   },
-  "bild": "assets/streamplan.jpg?v=20261214"
+  "bild": "assets/streamplan.jpg?v=20261221"
 }
